@@ -58,6 +58,7 @@ julia --project=. -e 'using Pkg; Pkg.instantiate()'
 julia --project=. -e 'using Pkg; Pkg.test()'
 julia --project=. scripts/apodeixis.jl --help
 julia --project=. scripts/apodeixis.jl audit path/to/source.jl
+julia --project=. scripts/apodeixis.jl audit-package path/to/PackageRoot.jl
 ----
 
 For a source file containing `@inbounds`, the initial policy checker also
@@ -89,9 +90,8 @@ document.
 
 == Development status
 
-This is research-stage software with an intentionally narrow first slice. Julia
-package tests have been added but must be run in a Julia-enabled environment
-before the package is treated as runtime-validated. Each implementation phase
+This is research-stage software with an intentionally narrow first slice. CI runs
+the package tests at the versions listed under Quick start. Each implementation phase
 must add adversarial negative tests and preserve explicit `UNKNOWN` /
 `UNSUPPORTED` outcomes; tests, JET reports, mutation scores, and benchmarks are
 evidence and gates, not formal proofs.
