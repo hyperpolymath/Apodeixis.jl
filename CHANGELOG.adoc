@@ -8,6 +8,13 @@ https://semver.org/spec/v2.0.0.html[Semantic Versioning].
 
 === [Unreleased]
 
+==== Changed
+
+* The package UUID is re-minted as version 8, as ADR-008 amendment D320 requires
+  for a Julia package that is not in General. An environment that lists the old
+  UUID in its `Project.toml` or `Manifest.toml` must remove and re-add Apodeixis.
+  The old UUID is in the git history of `Project.toml`.
+
 ==== Added
 
 * Package mode: `audit_package(root_file)` and `audit-package ROOT.jl` permit

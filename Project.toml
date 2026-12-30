@@ -1,5 +1,10 @@
+# The uuid below is version 8, as ADR-008 amendment D320 requires for a Julia
+# package that is not in General. It is reproducible:
+#   bash scripts/uuid-v8.sh julia-package-identity github.com/hyperpolymath/Apodeixis.jl
+# It replaces a version 4 uuid (in git history; not spelled out here because the
+# strict UUIDv8 check reads comments too). Never change it once registered.
 name = "Apodeixis"
-uuid = "7d8c4f3a-6a31-4f21-9c72-1d496dd2ad67"
+uuid = "723afa9d-6430-8862-8bd6-bd9dbfe68814"
 authors = ["Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>"]
 version = "0.1.0"
 
